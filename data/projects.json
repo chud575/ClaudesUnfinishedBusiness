@@ -1,14 +1,8 @@
 {
-  "synced": "2026-11-22",
+  "synced": "2026-12-08",
   "running": {
-    "asOf": "2026-11-22T12:31:00Z",
-    "cloud": [
-      {
-        "title": "Project status dashboard",
-        "id": "session_01GjRWATXXWfRG7KGMEu2Pv4",
-        "detail": "Adding the Currently running section"
-      }
-    ]
+    "asOf": "2026-12-08T22:55:00Z",
+    "cloud": []
   },
   "projects": [
     {
@@ -17,10 +11,10 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Solver brains and the advice server for the mixed games: Stud, Stud 8, Razz, the draw games and Hold'em.",
-      "status": "Badacey and Badeucy 5- and 6-player models are live and match the Mini. The Stud 8 seventh-card state leak is fixed and deployed. Stud High is retraining on the Mini (at 180M), with a duel watcher logging the trend.",
-      "next": "Check the Stud High trend log. Push the Hold'em replayer fix (cd4e342), which is committed locally but was never pushed or deployed. Sync the Badugi and Triple Draw cheat sheets to the mobile site.",
+      "status": "Sized the Hold'em solver: distinct rivers are 11.2M for AA, 7.6M for AKs and 21.7M for AKo. A one-hand heads-up tree (~10^11 decision points) fits; 3+ players doesn't. Stud High was retraining on the Mini.",
+      "next": "Decide whether to build the heads-up Hold'em tree.",
       "waiting": "",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "repos": [
         "HORSE-Solver"
       ],
@@ -81,16 +75,20 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Triple draw solver with a web trainer (TD27Web) and an iOS app.",
-      "status": "All 8 Poker School tracks and the Hand Calculator HORSE slots are deployed and verified. TD27Web is live, but its latest changes are uncommitted.",
-      "next": "Commit and push TD27Web. Check where the iOS trainer stands.",
-      "waiting": "",
-      "updated": "2026-11-21",
+      "status": "No-open-limp strategy exists only for 6-handed Single Draw; the 3-, 4- and 5-handed versions were never trained. A batch retrain is underway.",
+      "next": "Decide whether to queue the 3- to 5-handed no-open-limp runs after the batch retrain.",
+      "waiting": "Should Claude queue the 3-, 4- and 5-handed no-open-limp training runs after the batch retrain?",
+      "updated": "2026-12-08",
       "repos": [
         "TD27Web",
         "TD27Trainer-iOS"
       ],
       "links": [],
       "sessions": [
+        {
+          "title": "2-7 triple draw solver",
+          "id": "session_01GjRWASv2L4X9CUCHp2HRka"
+        },
         {
           "title": "2-7 triple draw solver",
           "id": "session_012o4EvjCxLD84bAyPfZeGXf"
@@ -103,10 +101,10 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "The umbrella site for the poker tools, with cheat sheets and instructional videos.",
-      "status": "Landing page is live. Garbled characters on the 2-7, A-5 and Badugi cheat sheets are fixed. A Poker School video was added but is uncommitted.",
-      "next": "Commit and push the Poker School video.",
+      "status": "Claude's project dashboard is live for admins. Hosting was reviewed: Hetzner is the best value, but staying on DigitalOcean with a US data center is fine. The Poker School video from earlier is still uncommitted.",
+      "next": "Decide on hosting, and commit the Poker School video.",
       "waiting": "",
-      "updated": "2026-11-21",
+      "updated": "2026-12-07",
       "repos": [
         "ShakyBets-Site"
       ],
@@ -148,10 +146,10 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Replays PokerStars hand histories and grades each decision.",
-      "status": "The hand builder is pushed (cc90ffb). GitHub, the local copy and the website all match, and the public repo was checked for personal details. Replayer grades are at v6.",
-      "next": "No open items noted. Move to Complete if you're happy with it.",
+      "status": "Training sessions are committed and pushed to main (30567c0), with the changelog and notes updated.",
+      "next": "No open items noted.",
       "waiting": "",
-      "updated": "2026-11-19",
+      "updated": "2026-12-07",
       "repos": [],
       "links": [],
       "sessions": [
@@ -167,10 +165,10 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Table overlay with stats and post-hand analysis.",
-      "status": "Added a post-hand analysis panel (the last 50 hands, graded through the Hand Replayer and TD27Web) and an overlay on/off switch. None of it is committed.",
+      "status": "The ChudsPokerDb repo was pushed on Dec 4. Earlier: a post-hand analysis panel and an overlay switch were added but not committed.",
       "next": "Commit the analysis panel work.",
       "waiting": "",
-      "updated": "2026-11-18",
+      "updated": "2026-12-04",
       "repos": [
         "ChudsPokerDb"
       ],
@@ -215,10 +213,10 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Neural-network Razz bots playing each other.",
-      "status": "Pushed to GitHub on Nov 21. No session notes to go on.",
+      "status": "Pushed to GitHub on Dec 5. No session notes to go on.",
       "next": "Tell Claude where this one stands so the dashboard can track it.",
       "waiting": "",
-      "updated": "2026-11-21",
+      "updated": "2026-12-05",
       "repos": [
         "Neural-Razz-Arena"
       ],
@@ -353,10 +351,10 @@
       "area": "Games",
       "category": "in_progress",
       "summary": "WWI biplane flying game demo.",
-      "status": "New villages and towns are live (build b4), checked at Verdun: about 3,900 objects and no errors.",
-      "next": "Fly it on the live site and see how the new villages look.",
+      "status": "Build b23 is live with the box kite as the Vector ship and right-stick roll in Vector and Arcade modes. Roll was tested by script only.",
+      "next": "Try the right-stick roll with a real controller.",
       "waiting": "",
-      "updated": "2026-11-22",
+      "updated": "2026-12-07",
       "repos": [],
       "links": [
         {
@@ -377,18 +375,28 @@
       "area": "Games",
       "category": "in_progress",
       "summary": "First-person shooter crossed with turn-based squad tactics.",
-      "status": "Level editor works (building showcase at localhost:8765/?edit). Claude proposed story ideas: an escalation loop, a two-foe design, and the player as a misunderstanding.",
-      "next": "Pick the story direction; Claude offered to write it up as a story doc.",
-      "waiting": "Pick a story direction so Claude can write the story doc.",
-      "updated": "2026-11-22",
+      "status": "X-DOOM is live on gamesbyclaude.com with doubled look speed, not yet play-tested. The level editor and story ideas (escalation loop, two foes) are from earlier sessions.",
+      "next": "Play-test X-DOOM on the live site, then pick a story direction.",
+      "waiting": "",
+      "updated": "2026-12-07",
       "repos": [],
-      "links": [],
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://gamesbyclaude.com/x-doom/"
+        }
+      ],
       "sessions": [
         {
           "title": "DOOM/X-COM hybrid game",
           "id": "session_01GjRWATH1tKNqwv85N2PLAC"
+        },
+        {
+          "title": "Game clone ideas discussion",
+          "id": "session_01GjRWATDAiDs4fESD4bpxD1"
         }
-      ]
+      ],
+      "unsure": true
     },
     {
       "id": "planetarium",
@@ -702,10 +710,10 @@
       "area": "Other",
       "category": "in_progress",
       "summary": "TradingView Pine Script that flags double tops, double bottoms and squeezes.",
-      "status": "The squeeze Pine Script is delivered, with tips for viewing it in TradingView.",
-      "next": "If the signal counts stay thin, ask for the Python version that runs across four coins.",
+      "status": "Fair-value-gap volume study done: volume helps slightly, and moving the stop to the impulse high gets it to about break-even. The strict setup made +0.06R over 264 trades, which isn't statistically significant.",
+      "next": "Decide whether to keep refining the strategy or drop it.",
       "waiting": "",
-      "updated": "2026-11-21",
+      "updated": "2026-12-05",
       "repos": [],
       "links": [],
       "sessions": [
@@ -736,22 +744,27 @@
     },
     {
       "id": "freeport-map",
-      "name": "Freeport Map",
+      "name": "Freeport",
       "area": "Other",
-      "category": "complete",
-      "summary": "Interactive map of Freeport.",
-      "status": "Hover and zoom work, and you confirmed them.",
-      "next": "",
+      "category": "in_progress",
+      "summary": "Freeport game: the interactive map, and now a playable Unity slice.",
+      "status": "A playable slice runs locally at localhost:8772/slice/: click Take a seat for the full run, or Straight to a fight to skip to combat. The interactive map was finished earlier.",
+      "next": "Play through the slice and give feedback.",
       "waiting": "",
-      "updated": "2026-11-19",
+      "updated": "2026-12-07",
       "repos": [],
       "links": [],
       "sessions": [
         {
+          "title": "Freeport Unity project exploration",
+          "id": "session_01GjRWAVNLRR3gQF3jsxUyiK"
+        },
+        {
           "title": "Freeport interactive map",
           "id": "session_01GjRWASfxzFJqN2NmjNxWPn"
         }
-      ]
+      ],
+      "unsure": true
     },
     {
       "id": "crypto-nodes",
@@ -778,10 +791,10 @@
       "area": "Other",
       "category": "in_progress",
       "summary": "This dashboard.",
-      "status": "First version built: an installable app, a Claude app view, and the project list filled in from your repos and sessions.",
-      "next": "Turn on GitHub Pages and install the app on your phone and computer.",
-      "waiting": "",
-      "updated": "2026-11-22",
+      "status": "Live on the ShakyBets admin portal and in the Claude app. The MacBook reporter is running. The twice-daily sync was broken until Dec 8 and is now fixed.",
+      "next": "Install the reporter on the M4 Mini so it shows in Currently running.",
+      "waiting": "Run the reporter install on the M4 Mini (the MacBook session printed the steps).",
+      "updated": "2026-12-08",
       "repos": [
         "ClaudesUnfinishedBusiness"
       ],
@@ -792,6 +805,216 @@
           "id": "session_01GjRWATXXWfRG7KGMEu2Pv4"
         }
       ]
+    },
+    {
+      "category": "in_progress",
+      "waiting": "",
+      "repos": [],
+      "links": [],
+      "sessions": [
+        {
+          "title": "Zork point-and-click recreation",
+          "id": "session_01GjRWAT4KepzDw179pGGU64"
+        }
+      ],
+      "updated": "2026-12-08",
+      "id": "dead-letters",
+      "name": "Dead Letters",
+      "area": "Games",
+      "summary": "Text adventure in the classic parser style.",
+      "status": "Playable locally (preview server at localhost:8788). Sixteen scripted runs reach the win.",
+      "next": "Play it yourself and give feedback."
+    },
+    {
+      "category": "in_progress",
+      "waiting": "Say when to deploy the new dark-hold opening.",
+      "repos": [],
+      "links": [],
+      "sessions": [
+        {
+          "title": "Space Station Vector 1",
+          "id": "session_01GjRWAVGAr1giiRqZxENV1Y"
+        }
+      ],
+      "updated": "2026-12-08",
+      "id": "space-station-vector",
+      "name": "Space Station Vector 1",
+      "area": "Games",
+      "summary": "Vector-graphics space station game.",
+      "status": "A new dark-hold opening is built and ready to deploy.",
+      "next": "Deploy the new opening once you say so."
+    },
+    {
+      "category": "in_progress",
+      "waiting": "In the headset, turn DASH SCREENS off, then SHIP HULL off, and tell Claude which one stops the left-eye flicker.",
+      "repos": [],
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://gamesbyclaude.com/talon-wing/"
+        }
+      ],
+      "sessions": [
+        {
+          "title": "Star Wars Trench Run",
+          "id": "session_01GjRWAUAXz71P8yjFF1vPkt"
+        }
+      ],
+      "updated": "2026-12-07",
+      "id": "talon-wing",
+      "name": "Talon Wing",
+      "area": "Games",
+      "summary": "Trench-run space shooter with a VR mode.",
+      "status": "Vector mode is live on gamesbyclaude.com, tested on desktop only. There's a left-eye flicker in VR.",
+      "next": "Find which setting causes the VR flicker."
+    },
+    {
+      "category": "in_progress",
+      "waiting": "On the Quest, check the build number and how the stick behaves.",
+      "repos": [],
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://gamesbyclaude.com/sunken-orrery"
+        }
+      ],
+      "sessions": [
+        {
+          "title": "Eye of the Beholder recreations",
+          "id": "session_01GjRWATUcADwERQapfMkZTP"
+        }
+      ],
+      "updated": "2026-12-07",
+      "id": "sunken-orrery",
+      "name": "Sunken Orrery",
+      "area": "Games",
+      "summary": "Dungeon crawler in the style of the early-90s classics, with Quest support.",
+      "status": "Build 2611281156 is live on gamesbyclaude.com.",
+      "next": "Check the build number and stick behavior on the Quest."
+    },
+    {
+      "category": "in_progress",
+      "waiting": "",
+      "repos": [],
+      "links": [],
+      "sessions": [
+        {
+          "title": "Living Vectors game prototype",
+          "id": "session_01GjRWAUB21YMAgLYwTmCVLP"
+        },
+        {
+          "title": "Vector Jungle",
+          "id": "session_01GjRWAS3gvPguSWiWQ9MhtW"
+        }
+      ],
+      "updated": "2026-12-07",
+      "id": "living-vectors",
+      "name": "Living Vectors & Vector Rally",
+      "area": "Games",
+      "summary": "Vector-graphics games on gamesbyclaude.com.",
+      "status": "Vector Rally and Living Vectors are live and load without errors. Living Vectors has a new original march soundtrack. VR is untested on the Quest 2.",
+      "next": "Try both in VR on the Quest 2.",
+      "unsure": true
+    },
+    {
+      "category": "in_progress",
+      "waiting": "",
+      "repos": [],
+      "links": [
+        {
+          "label": "Play",
+          "url": "https://gamesbyclaude.com/throwback/"
+        }
+      ],
+      "sessions": [
+        {
+          "title": "Game clone ideas discussion",
+          "id": "session_01GjRWATDAiDs4fESD4bpxD1"
+        }
+      ],
+      "updated": "2026-12-07",
+      "id": "throwback",
+      "name": "Throwback",
+      "area": "Games",
+      "summary": "Retro game on gamesbyclaude.com.",
+      "status": "Live on gamesbyclaude.com with doubled look speed.",
+      "next": "Play-test it on the live site.",
+      "unsure": true
+    },
+    {
+      "category": "in_progress",
+      "waiting": "Playtest it and tell Claude about any issues.",
+      "repos": [],
+      "links": [],
+      "sessions": [
+        {
+          "title": "Chess-CCG hybrid game design",
+          "id": "session_01GjRWAUrBD6eyzAZCviphG8"
+        }
+      ],
+      "updated": "2026-12-04",
+      "id": "chess-ccg",
+      "name": "Chess-CCG Hybrid",
+      "area": "Games",
+      "summary": "Chess crossed with a collectible card game.",
+      "status": "The Banshee piece bends one chess rule and is being kept as designed.",
+      "next": "Playtest and report any issues."
+    },
+    {
+      "category": "in_progress",
+      "waiting": "Provide the API key so ofc-vision can switch from test mode to real recognition.",
+      "repos": [],
+      "links": [],
+      "sessions": [
+        {
+          "title": "Open-Faced-Chinese Poker",
+          "id": "session_01GjRWAUEpU56DsHGBYGni5E"
+        }
+      ],
+      "updated": "2026-12-07",
+      "id": "ofc-poker",
+      "name": "Open-Face Chinese Poker",
+      "area": "Poker",
+      "summary": "OFC tools on ShakyBets, including card recognition (ofc-vision).",
+      "status": "The ofc-vision service runs on the server in test mode, and its page on the site is behind the login.",
+      "next": "Switch ofc-vision from test mode to real card recognition."
+    },
+    {
+      "category": "in_progress",
+      "waiting": "",
+      "repos": [],
+      "links": [],
+      "sessions": [
+        {
+          "title": "Blade Runner Los Angeles in Quake",
+          "id": "session_01GjRWATTJm9pVtzLtSnqQxa"
+        }
+      ],
+      "updated": "2026-11-25",
+      "id": "blade-runner-quake",
+      "name": "Blade Runner LA in Quake",
+      "area": "Games",
+      "summary": "Neo-noir city level built in the Quake engine.",
+      "status": "No session notes to go on.",
+      "next": "Tell Claude where this one stands.",
+      "unsure": true
+    },
+    {
+      "category": "in_progress",
+      "waiting": "",
+      "repos": [
+        "The-Historical-Record"
+      ],
+      "links": [],
+      "sessions": [],
+      "updated": "2026-12-08",
+      "id": "historical-record",
+      "name": "The Historical Record",
+      "area": "Other",
+      "summary": "New repo, pushed Dec 8.",
+      "status": "Pushed to GitHub on Dec 8. No session notes to go on.",
+      "next": "Tell Claude what this is and where it stands.",
+      "unsure": true
     }
   ]
 }
