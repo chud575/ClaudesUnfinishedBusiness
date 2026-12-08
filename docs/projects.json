@@ -146,11 +146,13 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Replays PokerStars hand histories and grades each decision.",
-      "status": "Training sessions are committed and pushed to main (30567c0), with the changelog and notes updated.",
-      "next": "No open items noted.",
+      "status": "Big run of grading work pushed to ChudsPokerDb between Nov 29 and Dec 5: grades are saved hand by hand, each decision gets an X-ray grade and a correct/incorrect/blunder mark in the Action log, the tournament scorecard counts blunders, there's a Final judgement page across tournaments, and you can start training sessions built from your own hand histories. Training sessions are committed and pushed (30567c0).",
+      "next": "Play a few training sessions and note anything that grades oddly.",
       "waiting": "",
       "updated": "2026-12-07",
-      "repos": [],
+      "repos": [
+        "ChudsPokerDb"
+      ],
       "links": [],
       "sessions": [
         {
@@ -165,10 +167,10 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Table overlay with stats and post-hand analysis.",
-      "status": "The ChudsPokerDb repo was pushed on Dec 4. Earlier: a post-hand analysis panel and an overlay switch were added but not committed.",
+      "status": "Added a post-hand analysis panel (the last 50 hands, graded through the Hand Replayer and TD27Web) and an overlay on/off switch. None of it is committed.",
       "next": "Commit the analysis panel work.",
       "waiting": "",
-      "updated": "2026-12-04",
+      "updated": "2026-11-18",
       "repos": [
         "ChudsPokerDb"
       ],
@@ -213,10 +215,10 @@
       "area": "Poker",
       "category": "in_progress",
       "summary": "Neural-network Razz bots playing each other.",
-      "status": "Pushed to GitHub on Dec 5. No session notes to go on.",
+      "status": "The recent pushes to this repo (Nov 16 to Dec 5) are all trading scripts and studies, tracked under Double Top/Bottom Script. Nothing new on the Razz bots themselves.",
       "next": "Tell Claude where this one stands so the dashboard can track it.",
       "waiting": "",
-      "updated": "2026-12-05",
+      "updated": "2026-11-21",
       "repos": [
         "Neural-Razz-Arena"
       ],
@@ -710,11 +712,13 @@
       "area": "Other",
       "category": "in_progress",
       "summary": "TradingView Pine Script that flags double tops, double bottoms and squeezes.",
-      "status": "Fair-value-gap volume study done: volume helps slightly, and moving the stop to the impulse high gets it to about break-even. The strict setup made +0.06R over 264 trades, which isn't statistically significant.",
-      "next": "Decide whether to keep refining the strategy or drop it.",
+      "status": "Grew well past the first script. The Pine scripts and the Python studies behind them live in the Neural-Razz-Arena repo: big-move day and 5-minute studies, leg extension, flip streak, point of control, Keltner and squeeze breakout studies, and a Volume FVG script. Latest result: in the FVG volume study, the strict setup made +0.06R over 264 trades, which isn't statistically significant.",
+      "next": "Decide which of the studies are worth turning into a live alert or strategy, or drop it.",
       "waiting": "",
       "updated": "2026-12-05",
-      "repos": [],
+      "repos": [
+        "Neural-Razz-Arena"
+      ],
       "links": [],
       "sessions": [
         {
