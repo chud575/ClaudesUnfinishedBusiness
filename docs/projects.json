@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-08",
+  "synced": "2026-12-09",
   "running": {
     "asOf": "2026-12-08T22:55:00Z",
     "cloud": []
@@ -795,10 +795,10 @@
       "area": "Other",
       "category": "in_progress",
       "summary": "This dashboard.",
-      "status": "Live on the ShakyBets admin portal and in the Claude app. The MacBook reporter is running. The twice-daily sync was broken until Dec 8 and is now fixed.",
-      "next": "Install the reporter on the M4 Mini so it shows in Currently running.",
-      "waiting": "Run the reporter install on the M4 Mini (the MacBook session printed the steps).",
-      "updated": "2026-12-08",
+      "status": "Live on the ShakyBets admin portal and in the Claude app. Reporters are installed on the MacBook and the M4 Mini, and the twice-daily sync is running.",
+      "next": "Check the Currently running strip shows both Macs; fix anything that looks off.",
+      "waiting": "",
+      "updated": "2026-12-09",
       "repos": [
         "ClaudesUnfinishedBusiness"
       ],
